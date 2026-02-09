@@ -1,0 +1,770 @@
+* {
+    padding: opx;
+    margin: 0px;
+    font-family: FFDINforPuma, Inter, -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+#topdiv {
+    border: 0px solid rgb(25, 85, 206);
+    color: rgba(25, 25, 25, var(--tw-text-opacity));
+    opacity: 1;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.mainnav {
+    width: 100%;
+    position: sticky;
+    top: 0px;
+    border: 0px solid rgb(25, 85, 206);
+    display: flex;
+    background-color: rgb(11, 11, 11);
+    justify-content: space-evenly;
+    height: 82px;
+    align-items: center;
+    z-index: 10;
+}
+
+.chatbot1 {
+    border-radius: 50%;
+    background-color: white;
+    position: fixed;
+    bottom: 80px;
+    right: 50px;
+    text-align: center;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYi39F3J5c_zqZMPHyqXQ_a9xJ8BxHlBPEv1VNyYB8Ig&s&ec=73068120");
+    background-size: cover;
+    background-position: center;
+    height: 50px;
+    opacity: 0.8;
+    width: 50px;
+    z-index: 15;
+
+}
+
+.chatbot1:hover {
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.9);
+    opacity: 1;
+    /* width: 160px;
+      background-color: #333;
+      justify-content: flex-start;
+      padding-left: 15px; */
+}
+
+.ch1,
+.ch2,
+.ch3,
+.ch4 {
+    border: 0px solid rgb(25, 85, 206);
+    color: rgba(255, 255, 255);
+    display: flex;
+    height: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 14px;
+    padding-right: 14px;
+}
+
+.ch2 h1 {
+    font-size: 16px;
+    font-weight: 600;
+    position: relative;
+    color: white;
+    /* normal text color */
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.ch2:hover h1 {
+    color: rgba(140, 145, 152);
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+
+.ch1 {
+    width: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.pumaimg {
+    height: 90%;
+    width: 200%;
+    margin-right: 12px;
+
+}
+
+.ch2 {
+    padding-left: 0px;
+    padding-right: 25px;
+    width: 60%;
+}
+
+.ch3 {
+    width: 10%;
+}
+
+.ch4 {
+    width: 40%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.ch2 h1:hover {
+    color: rgba(255, 255, 255);
+    text-decoration: underline;
+    text-decoration-color: rgb(239, 145, 141);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: text-decoration 2s, text-decoration-color 0.50s, color .60s;
+    cursor: pointer;
+}
+
+.ch4 h1 {
+    font-size: 16px;
+    border: 1px solid rgba(140, 145, 152);
+    padding: 8px 22px;
+    font-weight: 600;
+    position: relative;
+    color: white;
+    /* normal text color */
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.nav4ch1:hover h1 {
+    border: 1px solid rgb(255, 255, 255);
+}
+
+.bor {
+    border: 0px solid red;
+    padding: 10px;
+    border-radius: 51%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bor:hover {
+    background-color: rgb(62, 64, 66);
+    transition: background-color .4s;
+}
+
+.div3 {
+    border: 0px solid red;
+    height: 440px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_1920/cms/images/bb24544644594c030d52212c7c04e67bb9a601fe?_a=BAMAK+eA0 1920w,");
+    background-size: cover;
+}
+
+.chdiv3 {
+    border: 0px solid red;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    opacity: 1;
+    text-align: center;
+    height: 140px;
+    width: 350px;
+    align-items: center;
+
+}
+
+.chdiv4 {
+    margin-right: 100px;
+    border: 0px solid red;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    opacity: 1;
+    text-align: right;
+    height: 140px;
+    width: 530px;
+    align-items: center;
+    margin-left: 710px;
+}
+
+.chdiv5 {
+    margin-right: 100px;
+    border: 0px solid red;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    opacity: 1;
+    text-align: right;
+    height: 140px;
+    width: 530px;
+    align-items: center;
+    margin-left: 710px;
+}
+
+.chdiv6 {
+    border: 0px solid red;
+    color: rgb(25, 25, 25);
+    font-size: 20px;
+    opacity: 1;
+    text-align: left;
+    height: 140px;
+    width: 400px;
+    align-items: center;
+    margin-left: 30px;
+}
+
+.div6h1 {
+    letter-spacing: 0.0000000001em;
+    font-weight: 650;
+}
+
+.cha {
+    font-weight: 500;
+}
+
+.cch2 {
+    font-size: 24px;
+}
+
+.cch3 {
+    margin-top: 28px;
+    margin-bottom: 16px;
+}
+
+
+.chdiv41 {
+    border: 0px solid red;
+    font-weight: 500;
+    width: 530px;
+    letter-spacing: 0.01em;
+
+}
+
+.chdiv42 {
+    font-size: 24px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv43 {
+    margin-top: 28px;
+    margin-bottom: 16px;
+    letter-spacing: 0.01em;
+}
+
+
+.chdiv51 {
+    border: 0px solid red;
+    font-weight: 500;
+    width: 530px;
+    letter-spacing: 0.01em;
+
+}
+
+.chdiv52 {
+    border: 0px solid red;
+    font-weight: 500;
+    width: 530px;
+    letter-spacing: 0.01em;
+
+}
+
+.chdiv521 {
+    border: 0px solid red;
+    font-size: 24px;
+    width: 530px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv53 {
+    border: 0px solid red;
+    margin-top: 28px;
+    width: 530px;
+    margin-bottom: 16px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv61 {
+    border: 0px solid red;
+    font-weight: 100;
+    width: 380px;
+    letter-spacing: 0.0000000001em;
+    font-family: system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+
+}
+
+.A1 {
+    background-color: rgb(6, 6, 6);
+    padding: 10px 18px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    color: white;
+    transition: background-color;
+    transition-duration: 0.3s;
+}
+
+.A1:hover {
+    background-color: rgb(31, 30, 30);
+
+}
+
+.chdiv62 {
+    border: 0px solid red;
+    font-size: 24px;
+    width: 530px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv63 {
+    border: 0px solid red;
+    margin-top: 28px;
+    width: 530px;
+    margin-bottom: 16px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv71 {
+    border: 0px solid red;
+    font-weight: 500;
+    width: 530px;
+    letter-spacing: 0.01em;
+
+}
+
+.chdiv72 {
+    border: 0px solid red;
+    font-weight: 500;
+    width: 530px;
+    letter-spacing: 0.01em;
+
+}
+
+.chdiv721 {
+    border: 0px solid red;
+    font-size: 24px;
+    width: 530px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv73 {
+    border: 0px solid red;
+    margin-top: 28px;
+    width: 530px;
+    margin-bottom: 16px;
+    letter-spacing: 0.01em;
+}
+
+.chdiv7 {
+    border: 0px solid red;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    opacity: 1;
+    text-align: center;
+    height: 140px;
+    width: 530px;
+    align-items: center;
+    margin-left: 10px;
+}
+
+
+
+a {
+    background-color: white;
+    padding: 10px 18px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    color: rgba(24, 24, 24);
+    transition: background-color;
+    transition-duration: 0.4s;
+}
+
+#a {
+    transition: background-color;
+    transition-duration: 0.4s;
+    margin-right: 8px;
+}
+
+a:hover {
+    background-color: rgb(208, 200, 200);
+}
+
+#a:hover {
+    background-color: rgb(208, 200, 200);
+}
+
+.div4 {
+    border: 0px solid red;
+    height: 440px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_2560/cms/images/8bbf14d77ba577371147320dfc1c783866cd6a8d?_a=BAMAK+eA0 2560w,");
+    background-size: cover;
+}
+
+
+.div5 {
+    border: 0px solid red;
+    height: 440px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_2560/cms/images/bb024042d0c11339fbb6b3545274e6f54d68c607?_a=BAMAK+eA0 2560w, ");
+    background-size: cover;
+}
+
+.div6 {
+    border: 0px solid red;
+    height: 500px;
+    background-color: rgb(71, 141, 153);
+
+}
+
+.chdiv26 {
+    margin-top: 90px;
+    margin-left: 30px;
+    border: 0px solid red;
+    height: 340px;
+    width: 600px;
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_539/cms/images/e83ff1ce83d3a3575466f3eb0539baddbbe97408?_a=BAMAK+eA0");
+    background-size: cover;
+    position: relative;
+    /* create stacking context */
+    z-index: 5;
+}
+
+
+
+.chdiv36 {
+    position: relative;
+    bottom: 630px;
+    right: 115px;
+    margin-left: 700px;
+    border: px solid red;
+    height: 680px;
+    width: 650px;
+}
+
+.v1 {
+
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    z-index: -1;
+
+}
+
+
+
+
+
+.div7 {
+    border: 0px solid red;
+    height: 430px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_2560/cms/images/dec3ba473e13f6d53dfcc26ed55fc96c9f6fcefb?_a=BAMAK+eA0 2560w, ");
+    background-size: cover;
+}
+
+.div8 {
+    border: 0px solid red;
+    height: 430px;
+    background-image: url("https://images.puma.com/image/upload/c_scale,f_auto,q_auto:good,w_2560/cms/images/8adc24a751f1d3200c61bfdb36ec5d75f0e8bfcc?_a=BAMAK+eA0 2560w,");
+    background-size: cover;
+}
+
+.comdiv {
+    background-color: rgb(216, 219, 224);
+    height: 84px;
+    text-align: center;
+}
+
+.hc {
+    padding-top: 15px;
+    font-size: 16px;
+    line-height: 1.428;
+    opacity: 1;
+    font-weight: 600;
+    color: rgba(25, 25, 25);
+
+}
+
+.p1 {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+
+.comdiv2 {
+    border: 0px solid red;
+    height: 80px;
+    text-align: center;
+
+}
+
+.hs {
+    padding-top: 15px;
+    opacity: 1;
+    font-weight: 700;
+    color: rgba(24, 24, 25);
+
+    font-size: 40px;
+    line-height: 1.142;
+
+}
+
+.ps {
+    margin-top: 14px;
+    font-size: 19px;
+}
+
+#mdiv {
+    border: 0px solid red;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mdivch1,
+.mdivch2,
+.mdivch3,
+.mdivch4,
+.mdivch5 {
+    border: 0px solid red;
+    height: 230px;
+    width: 230px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 6px;
+    margin-right: 10px;
+
+}
+
+.mdivch1 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/c39f634b65c6419006ed026c1da84b769040afd4?_a=BAMAK+eA0 1.5x");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdivch2 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/4f9440958a9e2d7230d27476baf0e6409f3a8ffc?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdivch3 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/6aba16d5e576d7e4624f7441000a8d1da40c779e?_a=BAMAK+eA0 1.5x, ");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdivch4 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/04c29c23eedb3b660b8b7f583c6f0a0e64a3f209?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdivch5 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/5cc21e63d452d1ee5867bd83409c4f2c8d2b5fec?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+#spanch {
+    color: white;
+    font-weight: 500;
+    margin-bottom: 40px;
+    font-size: 22px;
+    letter-spacing: -1px;
+    word-spacing: 1px;
+    margin-left: 15PX;
+}
+
+.md {
+    margin-bottom: 12px;
+}
+
+#mh1 {
+    margin-top: -8px;
+    margin-left: 52px;
+    font-size: 24px;
+    line-height: 1.1666;
+}
+
+#mdiv1 {
+    border: 0px solid red;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mdiv1ch1,
+.mdiv1ch2,
+.mdiv1ch3,
+.mdiv1ch4,
+.mdiv1ch5 {
+    border: 0px solid red;
+    height: 88%;
+    width: 230px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-left: 6px;
+    margin-right: 10px;
+
+}
+
+.mdiv1ch1 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/4868d93549932c98407eae6bce087c05b463fcaf?_a=BAMAK+eA0%201.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdiv1ch2 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/cdce8aa23cae2b3565029a7d9b84bda9ca89307d?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdiv1ch3 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/cc06cdb4ce4dcb3c9c5a6da0589c1714f92dae21?_a=BAMAK+eA0 1.5x, ");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdiv1ch4 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/f92fc931688d793ba9a03e53f87f3a15fecdea7b?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+.mdiv1ch5 {
+    background-image: url("https://images.puma.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto:good,w_539/cms/images/e526f1e0ad20e586f8ff9aeb934c2eac8e200ee3?_a=BAMAK+eA0 1.5x,");
+    background-size: cover;
+    display: flex;
+    justify-content: left;
+    align-items: end;
+}
+
+
+.last {
+
+    background-color: rgb(27, 27, 28);
+    height: 440px;
+    color: white;
+}
+
+.topul {
+    position: relative;
+    top: 60px;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+#ul1 {
+    width: 48%;
+    position: absolute;
+    left: 0px;
+    font-weight: 400;
+    cursor: pointer;
+    line-height: 1.8;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: transparent;
+    color: currentcolor;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0px, 1fr));
+
+}
+
+
+#h31 {
+    position: absolute;
+    left: 40px;
+    margin-top: 33px;
+    line-height: 0.8;
+}
+
+#ul3 {
+    position: relative;
+    top: 0px;
+    margin-left: 400px;
+    cursor: pointer;
+    line-height: 1.8;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: transparent;
+    color: currentcolor;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+#ul4 {
+    cursor: pointer;
+    font-weight: 400;
+    line-height: 1.8;
+    text-decoration: none;
+    font-size: 16px;
+    background-color: transparent;
+    color: currentcolor;
+}
+
+#a11 {
+    list-style: none;
+
+    border-radius: 50%;
+}
+
+.ia1{
+    display: inline-block;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(27, 27, 28);
+    
+}
+.ia1:hover{
+     background-color: rgb(54, 54, 59);
+}
